@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<title>中一數學科：計數機使用指南 (Casio fx-3650P II / 50FH II)</title>
+<style>
+    body { font-family: "Microsoft JhengHei", "Heiti TC", sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; background-color: #f9f9f9; }
+    h1 { color: #2c3e50; border-bottom: 2px solid #2c3e50; padding-bottom: 10px; }
+    h2 { color: #e67e22; margin-top: 30px; border-left: 5px solid #e67e22; padding-left: 10px; }
+    h3 { color: #34495e; margin-top: 20px; }
+    .note-box { background-color: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    
+    /* 按鍵樣式設計 */
+    kbd {
+        display: inline-block;
+        background: linear-gradient(to bottom, #f2f2f2, #d4d4d4);
+        border: 1px solid #a0a0a0;
+        border-bottom: 3px solid #888; /* 模擬按鍵厚度/陰影 */
+        border-radius: 6px;
+        color: #333;
+        font-family: Arial, sans-serif;
+        font-weight: bold;
+        font-size: 0.9em;
+        padding: 2px 8px;
+        margin: 0 2px;
+        text-shadow: 0 1px 0 #fff;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.2); /* 立體陰影 */
+        min-width: 20px;
+        text-align: center;
+    }
+
+    /* 特殊按鍵顏色 */
+    kbd.orange { background: linear-gradient(to bottom, #ffccbc, #ffab91); border-color: #ff7043; border-bottom-color: #d84315; color: #bf360c; }
+    kbd.blue { background: linear-gradient(to bottom, #bbdefb, #90caf9); border-color: #42a5f5; border-bottom-color: #1565c0; color: #0d47a1; }
+    kbd.dark { background: linear-gradient(to bottom, #546e7a, #37474f); border-color: #263238; border-bottom-color: #000; color: #fff; text-shadow: none;}
+
+    .warning { color: #c0392b; font-weight: bold; background: #fadbd8; padding: 10px; border-radius: 5px; border-left: 5px solid #c0392b;}
+    .tip { color: #27ae60; font-weight: bold; }
+</style>
+</head>
+<body>
+
+<h1>中一數學科：計數機使用指南</h1>
+<p style="color:#666; font-size:0.9em;">適用型號：Casio fx-3650P II / fx-50FH II<br>資料來源：香港道教聯合會青松中學 數學科筆記</p>
+
+<div class="note-box">
+
+    <h2>一、計算機外觀與保養</h2>
+    <ul>
+        <li><strong>保持原貌：</strong> 千萬不要在計算機上塗鴉、畫花或貼貼紙。</li>
+        <li><strong>寫名規則：</strong> 可以在機殼上寫名，但考試時機殼必須放在書包內或凳下。</li>
+        <li><strong>考試局規定：</strong> 計算機背面不得書寫或張貼貼紙，否則可能會被扣分甚至取消成績。</li>
+        <li><strong>機殼檢查：</strong> 確保滑蓋開合順暢。</li>
+    </ul>
+
+    <h2>二、基本操作與檢測</h2>
+    
+    <h3>1. 開關機</h3>
+    <ul>
+        <li><strong>開機：</strong> 按 <kbd class="orange">ON</kbd></li>
+        <li><strong>關機：</strong> 按 <kbd>SHIFT</kbd> 然後按 <kbd class="dark">AC</kbd> (OFF)</li>
+    </ul>
+
+    <h3>2. 新機按鍵檢查 (Service Mode)</h3>
+    <div class="warning">⚠️ 警告： 此操作會清除機內所有 Program（程式），如果已有寫入程式請勿操作。</div>
+    <ol>
+        <li><strong>進入模式：</strong> 同時按 <kbd>SHIFT</kbd> + <kbd class="orange">ON</kbd> + <kbd>7</kbd></li>
+        <li><strong>顯示測試：</strong> 按 <kbd>9</kbd>。檢查螢幕是否有斷字（會顯示全黑 88888888 等符號）。</li>
+        <li><strong>版本檢查：</strong> 連按 4 次 <kbd>SHIFT</kbd>，直到顯示 ROM 版本。</li>
+        <li><strong>自動檢查：</strong> 按 <kbd class="dark">AC</kbd>，等待出現 ROM OK。</li>
+        <li><strong>光暗檢查：</strong> 按 <kbd class="dark">AC</kbd>，這時可用左右鍵調整對比度（建議調至 09h），再按 <kbd class="dark">AC</kbd>。</li>
+        <li><strong>按鍵測試：</strong> 螢幕顯示 00 後，依照圖片中的「S型順序」按下所有按鍵（除了 ON）。最後才按 <kbd class="orange">ON</kbd> 完成。</li>
+    </ol>
+
+    <h2>三、顯示與輸入設定 (重要！)</h2>
+
+    <h3>1. 分數/小數顯示設定</h3>
+    <p class="tip">為了確保計算結果易讀，建議依以下步驟設定：</p>
+    <ul>
+        <li><strong>設定假分數顯示：</strong> 按 <kbd>SHIFT</kbd> → <kbd>MODE SETUP</kbd> → <kbd class="blue">Replay(右)</kbd> → <kbd>2</kbd> (選擇 d/c)</li>
+        <li><strong>設定指數顯示範圍 (Norm 1)：</strong> 按 <kbd>SHIFT</kbd> → <kbd>MODE SETUP</kbd> → <kbd class="blue">Replay(右)</kbd> → <kbd>3</kbd> (Norm) → <kbd>2</kbd></li>
+    </ul>
+
+    <h3>2. 輸入游標模式</h3>
+    <ul>
+        <li><strong>游標形狀 <code>|</code> (插字模式)：</strong> 輸入資料時，會插入在游標處，<strong>不會</strong>覆蓋原有資料。</li>
+        <li><strong>游標形狀 <code>_</code> (改字模式)：</strong> 輸入資料時，<strong>會</strong>覆蓋原有資料。</li>
+        <li><strong>切換方法：</strong> 按 <kbd>SHIFT</kbd> → <kbd>DEL</kbd> (INS)</li>
+    </ul>
+
+    <h3>3. 螢幕光暗調整</h3>
+    <ul>
+        <li>按 <kbd>SHIFT</kbd> → <kbd>MODE SETUP</kbd> → <kbd class="blue">Replay(下/左)</kbd> (找到 CONT 選單) → <kbd>1</kbd></li>
+        <li>使用 <kbd class="blue">Replay(左/右)</kbd> 調整深淺，完成後按 <kbd class="dark">AC</kbd></li>
+    </ul>
+
+    <h2>四、計算前檢查與基本運算</h2>
+
+    <h3>1. 計算前檢查 (歸零與模式重置)</h3>
+    <p>確保螢幕上方只顯示 <strong>D</strong> (代表 Degree 角度模式)，去除不必要的模式：</p>
+    <ul>
+        <li><strong>清除 CMPLX/SD/REG：</strong> 按 <kbd>MODE</kbd> → <kbd>1</kbd> (COMP)</li>
+        <li><strong>若顯示 R 或 G (弧度/梯度)：</strong> 按 <kbd>SHIFT</kbd> → <kbd>MODE</kbd> → <kbd>3</kbd> (DEG) → <kbd>1</kbd> (重置回 D)</li>
+        <li><strong>若顯示 FIX/SCI：</strong> 按 <kbd>SHIFT</kbd> → <kbd>MODE</kbd> → <kbd class="blue">Replay(右)</kbd> → <kbd>3</kbd> (Norm) → <kbd>2</kbd></li>
+    </ul>
+
+    <h3>2. 基本運算鍵</h3>
+    <ul>
+        <li><strong>等號：</strong> 按 <kbd class="blue">EXE</kbd></li>
+        <li><strong>負數：</strong> 按 <kbd>(-)</kbd> (注意不是減號 -)</li>
+        <li><strong>分數/小數轉換：</strong> 按 <kbd>ab/c</kbd></li>
+    </ul>
+
+    <h3>3. 分數運算技巧</h3>
+    <ul>
+        <li><strong>顯示切換：</strong> 計算 35 ÷ 8，螢幕顯示小數 4.375。按一次 <kbd>ab/c</kbd> 會變成帶分數顯示（如 4 ⌋ 3 ⌋ 8 或假分數 35 ⌋ 8）。</li>
+        <li><strong>帶分數與假分數轉換：</strong> 按 <kbd>SHIFT</kbd> + <kbd>ab/c</kbd> 可在帶分數（4&frac38;）與假分數（³⁵⁄₈）之間切換。</li>
+        <li><strong>輸入分數：</strong>
+            <ul>
+                <li>真分數 ⅝：輸入 <kbd>5</kbd> <kbd>ab/c</kbd> <kbd>8</kbd></li>
+                <li>帶分數 3⅛：輸入 <kbd>3</kbd> <kbd>ab/c</kbd> <kbd>1</kbd> <kbd>ab/c</kbd> <kbd>8</kbd></li>
+            </ul>
+        </li>
+    </ul>
+
+</div>
+</body>
+</html>
